@@ -1,0 +1,4 @@
+Add this to package.json inside the "app" folder:
+"engines": {
+  "node": "22.x"
+}
